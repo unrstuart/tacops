@@ -38,6 +38,7 @@
 // via that shared mapper, not a hand-written duplicate of it).
 import { getPlanetData } from "../src/assets/seasons";
 import { computeConquestProgress, isDominationSunk, pointsRemaining } from "../src/crusade/crusade-domination-view-model";
+import { isPlottableSample } from "../src/crusade/planet-tracker-view-model";
 import { activeSeason, type Season } from "../src/season";
 import type { CrusadePlanet } from "../src/api/types";
 
@@ -70,8 +71,8 @@ export interface PlanetHistoryRow {
   sunk: boolean;
 }
 
-// Pure: what to write for one planet at this tick. Only ever called on planets already filtered to
-// struggleData != null (the caller's job - see worker/poller.ts), so pointsRemaining never returns
+// Pure: what to write for one planet at this tick. Only ever called on planets that have capture
+// thresholds (the caller's job - see buildBucketUpsertStatements), so pointsRemaining never returns
 // Infinity here in practice (and computeConquestProgress never returns null here either).
 // TODO(2026-10-20): stop writing imperialRemaining/devastationRemaining once the season ending
 // 2026-10-17 is over - see PlanetHistorySample's own comment.
@@ -260,7 +261,9 @@ export function appendToHistoryCache(existing: HistoryCacheEntry | null, row: Pl
     imperialThreshold: row.imperialThreshold,
     devastationThreshold: row.devastationThreshold,
   };
-  const samples = !existing || isEraReset(existing.lastSunk, row.sunk) ? [sample] : compressHistorySamples([...existing.samples, sample]);
+  // Drops anything stored while the planet had no capture thresholds (see isPlottableSample).
+  const kept = existing?.samples.filter(isPlottableSample) ?? [];
+  const samples = !existing || isEraReset(existing.lastSunk, row.sunk) ? [sample] : compressHistorySamples([...kept, sample]);
   return { samples, lastSunk: row.sunk };
 }
 
@@ -326,13 +329,13 @@ export function isVisibleThisSeason(stored: StoredPlanetHistory | undefined, cur
 // loop) - independent of each other, and no longer gated by any fetch budget since this is all
 // local D1 reads/writes. A bucket whose read or merge throws is skipped (logged, not fatal) so one
 // corrupted bucket never blocks every other bucket's valid write this cycle. Planets with no
-// struggleData are skipped entirely - nothing to record, matching the old per-row behavior.
+// capture thresholds (see CrusadeStruggleData) are skipped entirely - there's nothing to record.
 export async function buildBucketUpsertStatements(db: D1Database, planets: readonly CrusadePlanet[], nowMs: number): Promise<D1PreparedStatement[]> {
   const currentSeason = activeSeason(nowMs);
   const bucketAssignments = buildBucketAssignments();
   const planetsByBucket = new Map<number, CrusadePlanet[]>();
   for (const planet of planets) {
-    if (!planet.struggleData) continue;
+    if (!computeConquestProgress(planet)) continue;
     const bucketId = bucketAssignments.get(planet.planetId) ?? 0;
     const existing = planetsByBucket.get(bucketId);
     if (existing) existing.push(planet);

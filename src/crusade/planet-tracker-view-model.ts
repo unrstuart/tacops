@@ -78,8 +78,9 @@ export function restartIfRecontested(state: TrackedPlanetState, planet: CrusadeP
 // where the fetched history already shows the planet captured moments before tracking started. A
 // no-op for an empty history (nothing recorded yet for this era, or the fetch failed/timed out).
 export function mergeHistoryIntoTrackedPlanetState(state: TrackedPlanetState, history: readonly TrackedPlanetSample[]): TrackedPlanetState {
-  if (history.length === 0) return state;
-  const samples = [...history, ...state.samples];
+  const plottable = history.filter(isPlottableSample);
+  if (plottable.length === 0) return state;
+  const samples = [...plottable, ...state.samples];
   const last = samples[samples.length - 1];
   const frozen = state.frozen || last.imperialRemaining <= 0 || last.devastationRemaining <= 0;
   return { ...state, samples, startedAtMs: samples[0].atMs, frozen };
@@ -91,7 +92,8 @@ export function mergeHistoryIntoTrackedPlanetState(state: TrackedPlanetState, hi
 // appendTrackedSample's own freeze condition, derived from the last sample rather than live data.
 // An empty history (nothing recorded yet) is a valid, un-frozen, zero-sample state - the graph
 // component already renders that as an empty plot rather than erroring.
-export function trackedStateFromHistory(planetId: string, history: readonly TrackedPlanetSample[], nowMs: number): TrackedPlanetState {
+export function trackedStateFromHistory(planetId: string, allHistory: readonly TrackedPlanetSample[], nowMs: number): TrackedPlanetState {
+  const history = allHistory.filter(isPlottableSample);
   const last = history[history.length - 1];
   const frozen = last ? last.imperialRemaining <= 0 || last.devastationRemaining <= 0 : false;
   return { planetId, startedAtMs: history[0]?.atMs ?? nowMs, samples: [...history], frozen };
@@ -345,6 +347,12 @@ function resolveRemaining(sample: TrackedPlanetSample, side: "imperial" | "devas
   return side === "imperial" ? sample.imperialRemaining : sample.devastationRemaining;
 }
 
+// Samples recorded while a planet had no capture thresholds yet carry no remaining value at all
+// (null once round-tripped through JSON), so there's nothing to plot or label for them.
+export function isPlottableSample(sample: TrackedPlanetSample): boolean {
+  return Number.isFinite(resolveRemaining(sample, "imperial")) && Number.isFinite(resolveRemaining(sample, "devastation"));
+}
+
 export interface GraphTimeWindow {
   startMs: number;
   endMs: number;
@@ -361,7 +369,7 @@ export interface GraphTimeWindow {
 // stretching sparse data to fill the space. No window (the default) preserves the natural,
 // sample-derived bounds this had before windowing existed.
 export function computeTrackerGraphData(state: TrackedPlanetState, window?: GraphTimeWindow): TrackerGraphData {
-  const { samples: allSamples } = state;
+  const allSamples = state.samples.filter(isPlottableSample);
   if (allSamples.length === 0) return EMPTY_GRAPH_DATA;
 
   const samples = window ? allSamples.filter((s) => s.atMs >= window.startMs && s.atMs <= window.endMs) : allSamples;

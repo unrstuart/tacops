@@ -735,3 +735,23 @@ describe("computeTotalHourlyRate", () => {
     expect(result).toEqual({ imperial: 0, devastation: 0 });
   });
 });
+
+describe("samples recorded without capture thresholds", () => {
+  // NaN remaining values become null once stored as JSON.
+  const unplottable = { atMs: 1000, imperialRemaining: null as unknown as number, devastationRemaining: null as unknown as number, imperialAccrued: 5 };
+  const good = { atMs: 2000, imperialRemaining: 900, devastationRemaining: 800 };
+
+  it("are dropped from history instead of being read as a captured planet", () => {
+    const state = trackedStateFromHistory("planet_001", [good, unplottable], 3000);
+
+    expect(state.samples).toEqual([good]);
+    expect(state.frozen).toBe(false);
+  });
+
+  it("never reach a graph's lines or labels", () => {
+    const data = computeTrackerGraphData({ planetId: "planet_001", startedAtMs: 1000, samples: [unplottable], frozen: false });
+
+    expect(data.imperial.line.label).toBeNull();
+    expect(data.imperial.line.values).toEqual([]);
+  });
+});

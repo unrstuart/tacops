@@ -32,6 +32,7 @@ import { NoticePill } from "./components/NoticePill";
 import { registerStaleVersionHandler, startVersionCheck } from "./version-check";
 import { fetchPlayerData } from "./api/fetch-player-data";
 import { buildPlayerDataExport } from "./api/player-data-export";
+import { saveJsonFile } from "./api/save-json-file";
 import { entryIsUnavailable } from "./board/board-view-model";
 import { activePlanetIds, fetchCrusadeData, fetchPlanetLeaderboard, resolveMyFactionId } from "./api/fetch-crusade-data";
 import { clearWebCredential, retrieveWebCredential, storeWebCredential } from "./api/store-web-credential";
@@ -1274,22 +1275,7 @@ export function App() {
       null,
       2,
     );
-    const defaultFileName = `tacops-${environment}-player-data.json`;
-    if (isTauri()) {
-      const { save } = await import("@tauri-apps/plugin-dialog");
-      const { invoke } = await import("@tauri-apps/api/core");
-      const path = await save({ defaultPath: defaultFileName, filters: [{ name: "JSON", extensions: ["json"] }] });
-      if (!path) return; // user cancelled the dialog
-      await invoke("write_text_file", { path, contents });
-    } else {
-      const blob = new Blob([contents], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = defaultFileName;
-      link.click();
-      URL.revokeObjectURL(url);
-    }
+    await saveJsonFile(contents, `tacops-${environment}-player-data.json`);
   }
 
   const totalHourlyRate = computeTotalHourlyRate(crusadeData?.planets ?? [], planetHistoryByPlanet, Date.now());
@@ -1318,7 +1304,9 @@ export function App() {
         // background poller's cache (see AnonymousCrusadeSection/worker/poller.ts). The full app
         // (credential form/GO/Tabs) stays behind the same "tap the title 8 times" / press "8"
         // trigger it always has (see toggleDevMode/handleKeyDown/handleTitleTap above).
-        <AnonymousCrusadeSection />
+        <ErrorBoundary fallbackLabel="Crusade">
+          <AnonymousCrusadeSection />
+        </ErrorBoundary>
       ) : (
         <>
           <p>

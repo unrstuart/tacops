@@ -409,3 +409,16 @@ describe("compressHistorySamples", () => {
     expect(compressHistorySamples([...oldEra, reopen, current])).toEqual([current]);
   });
 });
+
+describe("appendToHistoryCache with samples stored without capture thresholds", () => {
+  it("drops them when appending a real sample", () => {
+    const stale = { atMs: 1, imperialRemaining: null as unknown as number, devastationRemaining: null as unknown as number };
+
+    const result = appendToHistoryCache(
+      { samples: [stale], lastSunk: false },
+      { planetId: "planet_001", atMs: 2000, imperialRemaining: 900, devastationRemaining: 800, sunk: false },
+    );
+
+    expect(result.samples.map((s) => s.atMs)).toEqual([2000]);
+  });
+});

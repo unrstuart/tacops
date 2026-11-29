@@ -82,3 +82,9 @@ describe("toggleTrackedPlanetId", () => {
     expect(toggleTrackedPlanetId("planet_001", "planet_002")).toBe("planet_002");
   });
 });
+
+describe("isPlanetTrackable without capture thresholds", () => {
+  it("is false while struggleData is still empty, even with points on both sides", () => {
+    expect(isPlanetTrackable(planet({ pointsFor: 100, pointsAgainst: 200, struggleData: {} }))).toBe(false);
+  });
+});

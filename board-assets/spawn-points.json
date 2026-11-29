@@ -3945,6 +3945,1122 @@
       ]
     }
   ],
+  "C1_18": [
+    {
+      "spawnPointsSetIndex": 0,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 2,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 109.54,
+              "y": 343.69,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 71.07,
+              "y": 363.45,
+              "column": 1,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 148,
+              "y": 363.45,
+              "column": 3,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 71.07,
+              "y": 329.43,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 148,
+              "y": 323.93,
+              "column": 3,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 1,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 109.54,
+              "y": 106.55,
+              "column": 2,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 148,
+              "y": 126.31,
+              "column": 3,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 71.07,
+              "y": 126.31,
+              "column": 1,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 186.46,
+              "y": 106.55,
+              "column": 4,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 148,
+              "y": 86.79,
+              "column": 3,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 186.46,
+              "y": 67.03,
+              "column": 4,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 148,
+              "y": 47.27,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 109.54,
+              "y": 67.03,
+              "column": 2,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 71.07,
+              "y": 86.79,
+              "column": 1,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 186.46,
+              "y": 27.51,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 224.93,
+              "y": 47.27,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 263.39,
+              "y": 67.03,
+              "column": 6,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 1,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 32.61,
+              "y": 349.19,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 32.61,
+              "y": 309.67,
+              "column": 0,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 186.46,
+              "y": 349.19,
+              "column": 4,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 186.46,
+              "y": 309.67,
+              "column": 4,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 263.39,
+              "y": 309.67,
+              "column": 6,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 32.61,
+              "y": 180.1,
+              "column": 0,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 71.07,
+              "y": 160.34,
+              "column": 1,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 71.07,
+              "y": 199.86,
+              "column": 1,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 109.54,
+              "y": 180.1,
+              "column": 2,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 148,
+              "y": 160.34,
+              "column": 3,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 263.39,
+              "y": 146.08,
+              "column": 6,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 263.39,
+              "y": 106.55,
+              "column": 6,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 186.46,
+              "y": 67.03,
+              "column": 4,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 148,
+              "y": 86.79,
+              "column": 3,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 109.54,
+              "y": 106.55,
+              "column": 2,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 71.07,
+              "y": 86.79,
+              "column": 1,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 32.61,
+              "y": 106.55,
+              "column": 0,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 2,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 71.07,
+              "y": 160.34,
+              "column": 1,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 109.54,
+              "y": 180.1,
+              "column": 2,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 148,
+              "y": 160.34,
+              "column": 3,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 224.93,
+              "y": 165.84,
+              "column": 5,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 263.39,
+              "y": 146.08,
+              "column": 6,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 224.93,
+              "y": 289.91,
+              "column": 5,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 263.39,
+              "y": 309.67,
+              "column": 6,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 186.46,
+              "y": 309.67,
+              "column": 4,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 32.61,
+              "y": 349.19,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 71.07,
+              "y": 329.43,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 32.61,
+              "y": 309.67,
+              "column": 0,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 148,
+              "y": 323.93,
+              "column": 3,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 109.54,
+              "y": 67.03,
+              "column": 2,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 148,
+              "y": 47.27,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 186.46,
+              "y": 27.51,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 224.93,
+              "y": 47.27,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 263.39,
+              "y": 67.03,
+              "column": 6,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 3,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 71.07,
+              "y": 160.34,
+              "column": 1,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 1,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 109.54,
+              "y": 180.1,
+              "column": 2,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 1,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 109.54,
+              "y": 343.69,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 148,
+              "y": 323.93,
+              "column": 3,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 186.46,
+              "y": 309.67,
+              "column": 4,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 71.07,
+              "y": 329.43,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 186.46,
+              "y": 270.15,
+              "column": 4,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 109.54,
+              "y": 309.67,
+              "column": 2,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 148,
+              "y": 289.91,
+              "column": 3,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 148,
+              "y": 47.27,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 186.46,
+              "y": 27.51,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 224.93,
+              "y": 47.27,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 4,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 71.07,
+              "y": 295.41,
+              "column": 1,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 109.54,
+              "y": 275.65,
+              "column": 2,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 148,
+              "y": 255.88,
+              "column": 3,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 186.46,
+              "y": 236.12,
+              "column": 4,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 32.61,
+              "y": 180.1,
+              "column": 0,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 263.39,
+              "y": 146.08,
+              "column": 6,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 186.46,
+              "y": 27.51,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 109.54,
+              "y": 67.03,
+              "column": 2,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 148,
+              "y": 86.79,
+              "column": 3,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 186.46,
+              "y": 106.55,
+              "column": 4,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 109.54,
+              "y": 106.55,
+              "column": 2,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 148,
+              "y": 126.31,
+              "column": 3,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 5,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 2,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 32.61,
+              "y": 349.19,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 71.07,
+              "y": 363.45,
+              "column": 1,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 148,
+              "y": 323.93,
+              "column": 3,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 186.46,
+              "y": 309.67,
+              "column": 4,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 263.39,
+              "y": 309.67,
+              "column": 6,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 1,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 148,
+              "y": 47.27,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 148,
+              "y": 86.79,
+              "column": 3,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 186.46,
+              "y": 67.03,
+              "column": 4,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 224.93,
+              "y": 47.27,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 224.93,
+              "y": 86.79,
+              "column": 5,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 109.54,
+              "y": 67.03,
+              "column": 2,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 71.07,
+              "y": 86.79,
+              "column": 1,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 263.39,
+              "y": 67.03,
+              "column": 6,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 186.46,
+              "y": 27.51,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 32.61,
+              "y": 106.55,
+              "column": 0,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 186.46,
+              "y": 106.55,
+              "column": 4,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 109.54,
+              "y": 106.55,
+              "column": 2,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "C1_21": [
     {
       "spawnPointsSetIndex": 0,
@@ -10606,6 +11722,879 @@
               "y": 27.54,
               "column": 2,
               "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "C1_45": [
+    {
+      "spawnPointsSetIndex": 0,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 30.52,
+              "y": 361.45,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 65.18,
+              "y": 379.18,
+              "column": 1,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 99.84,
+              "y": 361.45,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 134.5,
+              "y": 373.68,
+              "column": 3,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 169.16,
+              "y": 350.44,
+              "column": 4,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 134.5,
+              "y": 37.97,
+              "column": 3,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 30.52,
+              "y": 132.14,
+              "column": 0,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 238.48,
+              "y": 132.14,
+              "column": 6,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 30.52,
+              "y": 238.54,
+              "column": 0,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 238.48,
+              "y": 238.54,
+              "column": 6,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 134.5,
+              "y": 286.23,
+              "column": 3,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 99.84,
+              "y": 238.54,
+              "column": 2,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 169.16,
+              "y": 238.54,
+              "column": 4,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 99.84,
+              "y": 102.18,
+              "column": 2,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 169.16,
+              "y": 102.18,
+              "column": 4,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 65.18,
+              "y": 220.8,
+              "column": 1,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 203.82,
+              "y": 220.8,
+              "column": 5,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 1,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 30.52,
+              "y": 361.45,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 65.18,
+              "y": 343.71,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 65.18,
+              "y": 308.25,
+              "column": 1,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 99.84,
+              "y": 361.45,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 99.84,
+              "y": 61.21,
+              "column": 2,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 134.5,
+              "y": 78.94,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 169.16,
+              "y": 61.21,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 99.84,
+              "y": 162.1,
+              "column": 2,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 134.5,
+              "y": 144.37,
+              "column": 3,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 169.16,
+              "y": 162.1,
+              "column": 4,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 134.5,
+              "y": 179.83,
+              "column": 3,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 30.52,
+              "y": 238.54,
+              "column": 0,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 65.18,
+              "y": 220.8,
+              "column": 1,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 99.84,
+              "y": 238.54,
+              "column": 2,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 134.5,
+              "y": 250.77,
+              "column": 3,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 238.48,
+              "y": 303.97,
+              "column": 6,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 4,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 2,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 134.5,
+              "y": 179.83,
+              "column": 3,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 30.52,
+              "y": 132.14,
+              "column": 0,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 238.48,
+              "y": 132.14,
+              "column": 6,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 134.5,
+              "y": 114.41,
+              "column": 3,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 169.16,
+              "y": 314.97,
+              "column": 4,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 203.82,
+              "y": 327.2,
+              "column": 5,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 30.52,
+              "y": 361.45,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 65.18,
+              "y": 379.18,
+              "column": 1,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 30.52,
+              "y": 320.48,
+              "column": 0,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 238.48,
+              "y": 238.54,
+              "column": 6,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 203.82,
+              "y": 220.8,
+              "column": 5,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 169.16,
+              "y": 238.54,
+              "column": 4,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 99.84,
+              "y": 238.54,
+              "column": 2,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 65.18,
+              "y": 220.8,
+              "column": 1,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 30.52,
+              "y": 238.54,
+              "column": 0,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 3,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 2,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 30.52,
+              "y": 320.48,
+              "column": 0,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 65.18,
+              "y": 343.71,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 99.84,
+              "y": 361.45,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 65.18,
+              "y": 379.18,
+              "column": 1,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 30.52,
+              "y": 361.45,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 1,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 99.84,
+              "y": 61.21,
+              "column": 2,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 99.84,
+              "y": 102.18,
+              "column": 2,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 134.5,
+              "y": 78.94,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 169.16,
+              "y": 102.18,
+              "column": 4,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 169.16,
+              "y": 61.21,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 30.52,
+              "y": 132.14,
+              "column": 0,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 238.48,
+              "y": 132.14,
+              "column": 6,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 134.5,
+              "y": 114.41,
+              "column": 3,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 203.82,
+              "y": 48.98,
+              "column": 5,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 99.84,
+              "y": 132.14,
+              "column": 2,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 203.82,
+              "y": 119.91,
+              "column": 5,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 238.48,
+              "y": 72.21,
+              "column": 6,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 12,
+              "x": 65.18,
+              "y": 119.91,
+              "column": 1,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 13,
+              "x": 238.48,
+              "y": 102.18,
+              "column": 6,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 14,
+              "x": 203.82,
+              "y": 89.95,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 15,
+              "x": 169.16,
+              "y": 132.14,
+              "column": 4,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 16,
+              "x": 65.18,
+              "y": 149.87,
+              "column": 1,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 17,
+              "x": 203.82,
+              "y": 149.87,
+              "column": 5,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 18,
+              "x": 238.48,
+              "y": 173.11,
+              "column": 6,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 19,
+              "x": 134.5,
+              "y": 144.37,
+              "column": 3,
+              "row": 6,
               "spawnPointType": 0,
               "tag": "",
               "direction": 3,
@@ -59517,6 +61506,981 @@
               "y": 157.08,
               "column": 4,
               "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "LE1_15": [
+    {
+      "spawnPointsSetIndex": 0,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 1,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 238.48,
+              "y": 66.71,
+              "column": 6,
+              "row": 8,
+              "spawnPointType": 11,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 65.18,
+              "y": 43.47,
+              "column": 1,
+              "row": 9,
+              "spawnPointType": 11,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 2,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 30.52,
+              "y": 309.48,
+              "column": 0,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 65.18,
+              "y": 327.21,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 99.84,
+              "y": 344.94,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 134.5,
+              "y": 327.21,
+              "column": 3,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 99.84,
+              "y": 309.48,
+              "column": 2,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 1,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 65.18,
+              "y": 114.41,
+              "column": 1,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 65.18,
+              "y": 196.35,
+              "column": 1,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 203.82,
+              "y": 48.98,
+              "column": 5,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 134.5,
+              "y": 160.88,
+              "column": 3,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 169.16,
+              "y": 31.24,
+              "column": 4,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 134.5,
+              "y": 196.35,
+              "column": 3,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 169.16,
+              "y": 173.11,
+              "column": 4,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 99.84,
+              "y": 214.08,
+              "column": 2,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 65.18,
+              "y": 231.82,
+              "column": 1,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 99.84,
+              "y": 66.71,
+              "column": 2,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 134.5,
+              "y": 84.44,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 203.82,
+              "y": 291.74,
+              "column": 5,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 203.82,
+              "y": 327.21,
+              "column": 5,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 238.48,
+              "y": 274.01,
+              "column": 6,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 238.48,
+              "y": 309.48,
+              "column": 6,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 2,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 238.48,
+              "y": 309.48,
+              "column": 6,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 203.82,
+              "y": 327.21,
+              "column": 5,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 169.16,
+              "y": 350.45,
+              "column": 4,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 134.5,
+              "y": 327.21,
+              "column": 3,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 99.84,
+              "y": 344.94,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 203.82,
+              "y": 48.98,
+              "column": 5,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 169.16,
+              "y": 31.24,
+              "column": 4,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 169.16,
+              "y": 66.71,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 134.5,
+              "y": 48.98,
+              "column": 3,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 169.16,
+              "y": 96.67,
+              "column": 4,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 238.48,
+              "y": 66.71,
+              "column": 6,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 99.84,
+              "y": 66.71,
+              "column": 2,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 99.84,
+              "y": 25.74,
+              "column": 2,
+              "row": 9,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 134.5,
+              "y": 84.44,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 203.82,
+              "y": 84.44,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 65.18,
+              "y": 84.44,
+              "column": 1,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 238.48,
+              "y": 96.67,
+              "column": 6,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "LE1_21": [
+    {
+      "spawnPointsSetIndex": 0,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 2,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 32.61,
+              "y": 320.67,
+              "column": 0,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 71.07,
+              "y": 340.43,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 109.54,
+              "y": 360.19,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 224.93,
+              "y": 368.95,
+              "column": 5,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 263.39,
+              "y": 349.19,
+              "column": 6,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 1,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 71.07,
+              "y": 47.27,
+              "column": 1,
+              "row": 8,
+              "spawnPointType": 11,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 224.93,
+              "y": 47.27,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 11,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 1,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 148,
+              "y": 131.81,
+              "column": 3,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 32.61,
+              "y": 151.58,
+              "column": 0,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 71.07,
+              "y": 210.86,
+              "column": 1,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 148,
+              "y": 205.36,
+              "column": 3,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 263.39,
+              "y": 185.6,
+              "column": 6,
+              "row": 4,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 109.54,
+              "y": 106.55,
+              "column": 2,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 186.46,
+              "y": 106.55,
+              "column": 4,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 186.46,
+              "y": 236.12,
+              "column": 4,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 224.93,
+              "y": 255.88,
+              "column": 5,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 32.61,
+              "y": 236.12,
+              "column": 0,
+              "row": 3,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 224.93,
+              "y": 86.79,
+              "column": 5,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 0,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 32.61,
+              "y": 360.19,
+              "column": 0,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 109.54,
+              "y": 360.19,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 148,
+              "y": 340.43,
+              "column": 3,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 186.46,
+              "y": 354.69,
+              "column": 4,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 263.39,
+              "y": 349.19,
+              "column": 6,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spawnPointsSetIndex": 2,
+      "groups": [
+        {
+          "teamWithPlayerIndex": 0,
+          "machineOfWarPosition": 2,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 32.61,
+              "y": 320.67,
+              "column": 0,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 71.07,
+              "y": 340.43,
+              "column": 1,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 109.54,
+              "y": 360.19,
+              "column": 2,
+              "row": 0,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 109.54,
+              "y": 320.67,
+              "column": 2,
+              "row": 1,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 71.07,
+              "y": 300.91,
+              "column": 1,
+              "row": 2,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 0,
+              "room": -1
+            }
+          ]
+        },
+        {
+          "teamWithPlayerIndex": 1,
+          "machineOfWarPosition": 1,
+          "spawnPoints": [
+            {
+              "index": 0,
+              "x": 263.39,
+              "y": 67.03,
+              "column": 6,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 1,
+              "x": 186.46,
+              "y": 27.51,
+              "column": 4,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 2,
+              "x": 224.93,
+              "y": 47.27,
+              "column": 5,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 3,
+              "x": 186.46,
+              "y": 67.03,
+              "column": 4,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 4,
+              "x": 224.93,
+              "y": 86.79,
+              "column": 5,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 5,
+              "x": 263.39,
+              "y": 112.05,
+              "column": 6,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 6,
+              "x": 148,
+              "y": 47.27,
+              "column": 3,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 7,
+              "x": 186.46,
+              "y": 106.55,
+              "column": 4,
+              "row": 6,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 8,
+              "x": 109.54,
+              "y": 27.51,
+              "column": 2,
+              "row": 8,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 9,
+              "x": 263.39,
+              "y": 146.08,
+              "column": 6,
+              "row": 5,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 10,
+              "x": 148,
+              "y": 86.79,
+              "column": 3,
+              "row": 7,
+              "spawnPointType": 0,
+              "tag": "",
+              "direction": 3,
+              "room": -1
+            },
+            {
+              "index": 11,
+              "x": 224.93,
+              "y": 131.81,
+              "column": 5,
+              "row": 6,
               "spawnPointType": 0,
               "tag": "",
               "direction": 3,
