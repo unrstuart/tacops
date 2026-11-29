@@ -1,11 +1,11 @@
 import type { CrusadePlanet } from "../api/types";
-import { isDominationSunk, pointsRemaining } from "./crusade-domination-view-model";
+import { computeConquestProgress, isDominationSunk, pointsRemaining } from "./crusade-domination-view-model";
 
 // "Available to track" per the tracker feature's spec: real struggle data, both sides still have
 // points left to capture (a side already at 0 remaining is about to flip, if it hasn't already),
 // and not already sunk (captured or in post-capture cooldown - see isDominationSunk).
 export function isPlanetTrackable(planet: CrusadePlanet): boolean {
-  if (!planet.struggleData) return false;
+  if (!computeConquestProgress(planet)) return false;
   if (isDominationSunk(planet)) return false;
   const remaining = pointsRemaining(planet);
   return remaining.imperial > 0 && remaining.devastation > 0;

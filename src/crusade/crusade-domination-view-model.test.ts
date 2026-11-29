@@ -91,6 +91,21 @@ describe("computeConquestProgress", () => {
   });
 });
 
+describe("a planet whose capture thresholds aren't defined yet", () => {
+  // What GET_CRUSADE sends during Expansion, and still sends just after Domination begins.
+  const pending = planet({ sideOwner: "Against", pointsFor: 100, pointsAgainst: 200, struggleData: {} });
+
+  it("has no progress or capture race to show, rather than undefined thresholds", () => {
+    expect(computeConquestProgress(pending)).toBeNull();
+    expect(computeCaptureRace(pending)).toBeNull();
+    expect(pointsRemaining(pending)).toEqual({ imperial: Infinity, devastation: Infinity });
+  });
+
+  it("is also treated that way with only one of the two thresholds", () => {
+    expect(computeConquestProgress(planet({ struggleData: { conquestThresholdPointsAttacker: 500 } }))).toBeNull();
+  });
+});
+
 describe("computeCaptureRace", () => {
   it("returns null when the planet has no struggleData", () => {
     expect(computeCaptureRace(planet())).toBeNull();

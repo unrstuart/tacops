@@ -21,6 +21,8 @@ export function computeConquestProgress(planet: CrusadePlanet): ConquestProgress
   const imperialOwns = planet.sideOwner?.toLowerCase() === "for";
   const imperialThreshold = imperialOwns ? conquestThresholdPointsDefender : conquestThresholdPointsAttacker;
   const devastationThreshold = imperialOwns ? conquestThresholdPointsAttacker : conquestThresholdPointsDefender;
+  // No thresholds, nothing to measure progress against (see CrusadeStruggleData).
+  if (imperialThreshold === undefined || devastationThreshold === undefined) return null;
   const imperialCurrent = planet.pointsFor ?? 0;
   const devastationCurrent = planet.pointsAgainst ?? 0;
   return {

@@ -45,8 +45,10 @@ export interface CrusadePhase {
 }
 
 export interface CrusadeStruggleData {
-  conquestThresholdPointsAttacker: number;
-  conquestThresholdPointsDefender: number;
+  // Absent during Expansion, when struggleData is an empty object - and it stays that way for a
+  // while after the schedule has already moved on to Domination.
+  conquestThresholdPointsAttacker?: number;
+  conquestThresholdPointsDefender?: number;
   // True for planets still inside the ~8h post-expansion lockout, before they become targetable
   // again in the Domination/STRUGGLE phase - recaptureTimestamp is when that lockout ends.
   isExpansionCooldown?: boolean;

@@ -1304,7 +1304,9 @@ export function App() {
         // background poller's cache (see AnonymousCrusadeSection/worker/poller.ts). The full app
         // (credential form/GO/Tabs) stays behind the same "tap the title 8 times" / press "8"
         // trigger it always has (see toggleDevMode/handleKeyDown/handleTitleTap above).
-        <AnonymousCrusadeSection />
+        <ErrorBoundary fallbackLabel="Crusade">
+          <AnonymousCrusadeSection />
+        </ErrorBoundary>
       ) : (
         <>
           <p>
