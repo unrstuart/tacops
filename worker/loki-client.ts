@@ -10,9 +10,18 @@ import md5 from "js-md5";
 // across APP_START, CONNECT, and GET_PLAYER in the same session - not re-derived per call. Same
 // values on both prod and QA. Refreshed 2026-09-18 from a fresh prod capture (only prod - QA's
 // value is assumed unchanged, not independently reconfirmed this time).
-const GAME_CONFIG_VERSION = "39544f90b23c604016f7549b4561719a";
-const MULTI_CONFIG_VERSION = "baa3abeef58d35f24dfb0ee70b15f130";
-const INSTALL_ID = "scraper-installid";
+const GAME_CONFIG_VERSION = "d885a41a5ee4d1617ce6f69accbb0610";
+const MULTI_CONFIG_VERSION = "e5a998c56f2c7fe0fcbe4108e22a4bb5";
+const INSTALL_ID = "541ac316-4bc3-4d48-8d22-59cc9ca423e1";
+// Device identity copied from a real APP_START captured from the actual macOS game client.
+const DEVICE_ID = "1018676D-2ABE-5852-8EFF-270929BC5630";
+const DEVICE_OS = "Mac OS X 27.3.0";
+const DEVICE_TYPE = "Mac14,7";
+const LOCALE = "en-US";
+const PLATFORM = "macOS";
+const STORE = "WebStore";
+const DISTRIBUTION = "Desktop";
+const COUNTRY_CODE = "ZZ";
 
 interface EnvironmentConfig {
   baseUrl: string;
@@ -25,10 +34,8 @@ interface EnvironmentConfig {
   builtInMultiConfigVersion: string;
 }
 
-// The fields below come straight from a real captured QA CONNECT request and differ from prod.
-// Device/hardware fingerprint fields (os, model, screen size, graphics, ram, ...) are deliberately
-// left as generic scraper values on both environments instead of mirrored from that capture - prod
-// already works fine with fully fake device data, so there's no evidence the backend validates them.
+// Per-environment fields. Device/hardware fingerprint fields in CONNECT are copied verbatim from a
+// real prod CONNECT captured from the actual macOS game client and are sent on both environments.
 const PROD_CONFIG: EnvironmentConfig = {
   baseUrl: "https://api-live.loki.snowprintstudios.com/player/player2/userId",
   gameEventBaseUrl: "https://api-live.loki.snowprintstudios.com/game-event/game3/userId",
@@ -36,7 +43,7 @@ const PROD_CONFIG: EnvironmentConfig = {
   bundleId: "com.snowprintstudios.tacticus",
   jenkinsBuildBranchInfo: "release",
   // Refreshed 2026-09-18 from a fresh prod capture.
-  builtInMultiConfigVersion: "70bbe6c887f27cd4143ced37954a1fad",
+  builtInMultiConfigVersion: "2eb1edf4742696b9a352f5d184641b20",
 };
 
 // gameEventBaseUrl here is derived by analogy with prod (same api-staging host, same
@@ -135,18 +142,20 @@ export async function bootstrapSession(environment: string, userId: string, clie
     {
       appId: "loki",
       apiVersion: "0.1",
-      os: "Linux",
-      deviceType: "server",
-      deviceName: "scraper",
-      deviceId: "scraper",
-      locale: "en_US",
+      os: DEVICE_OS,
+      deviceType: DEVICE_TYPE,
+      deviceName: "",
+      deviceId: DEVICE_ID,
+      locale: LOCALE,
       userId,
       appVersion: "1.45.68.3243",
       universeVersion: "universe_not_needed",
       installId: INSTALL_ID,
-      platform: "Linux",
-      store: "Server",
-      countryCode: "US",
+      platform: PLATFORM,
+      store: STORE,
+      distribution: DISTRIBUTION,
+      countryCode: COUNTRY_CODE,
+      storefrontCountryCode: "NotAvailable",
     },
     config,
   );
@@ -157,27 +166,27 @@ export async function bootstrapSession(environment: string, userId: string, clie
     clientSecret,
     deviceData: {
       installId: INSTALL_ID,
-      deviceId: "scraper",
-      countryCode: "US",
-      locale: "en_US",
-      manufacturer: "scraper",
-      model: "scraper",
-      os: "Linux",
+      deviceId: DEVICE_ID,
+      countryCode: COUNTRY_CODE,
+      locale: LOCALE,
+      manufacturer: "EditorManufacturer",
+      model: DEVICE_TYPE,
+      os: DEVICE_OS,
       buildString: "1.45.68.3243",
-      screenWidth: 1920,
-      screenHeight: 1080,
-      platform: "Linux",
-      store: "Server",
-      distribution: "Desktop",
-      ram: 8192,
+      screenWidth: 642,
+      screenHeight: 1942,
+      platform: PLATFORM,
+      store: STORE,
+      distribution: DISTRIBUTION,
+      ram: 16384,
       environmentId: config.environmentId,
       jenkinsBuildBranchInfo: config.jenkinsBuildBranchInfo,
       bundleId: config.bundleId,
-      graphicsDeviceName: "None",
-      graphicsShaderLevel: 0,
-      graphicsMemorySize: 0,
-      processorType: "scraper",
-      supportedTextureFormats: "None",
+      graphicsDeviceName: "Apple M2",
+      graphicsShaderLevel: 50,
+      graphicsMemorySize: 12124,
+      processorType: "Apple M2",
+      supportedTextureFormats: "ASTC",
     },
   };
   // QA's credentials file has no snowId at all, and a real captured QA CONNECT request omits the
@@ -218,20 +227,14 @@ export async function fetchPlayerDataFromLoki(
 const GAME_EVENT_SALT = "Sp#!";
 const UNIVERSE_VERSION = "universe_not_needed";
 
-// Deliberately NOT GAME_CONFIG_VERSION/MULTI_CONFIG_VERSION above, and not
-// config.builtInMultiConfigVersion either. These three travel together as one matched set
-// representing the live client's *current* config generation - confirmed by a live capture of a
-// totally unrelated playerEvent call (a fresh APP_START) showing the identical trio. The
-// constants above are simply from an older generation that CONNECT/GET_PLAYER still tolerate,
-// while GET_CRUSADE strictly validates against the current one (a first live GET_CRUSADE call
-// using the older MULTI_CONFIG_VERSION/builtInMultiConfigVersion here failed with
-// "Could not find gameConfig ... in multiConfig=..."). If this trio ever goes stale again,
-// recapture all three together from *any* current live call - they're not something unique to
-// game-event calls, just the current generation, whatever call happens to be handy to capture.
-const GAME_EVENT_GAME_CONFIG_VERSION = "095fb039d4e0a0b1ff90b8104ca5e393";
-const GAME_EVENT_MULTI_CONFIG_VERSION = "abe12f6fd5361f20f5379ae62ecd5882";
+// A real GET_CRUSADE captured from the actual game client carries exactly the same config trio as
+// APP_START/CONNECT, so game events share the constants above instead of having their own.
+// If the server ever rejects these ("Could not find gameConfig ..."), recapture from any current
+// live call - the whole client moves to a new generation at once.
+const GAME_EVENT_GAME_CONFIG_VERSION = GAME_CONFIG_VERSION;
+const GAME_EVENT_MULTI_CONFIG_VERSION = MULTI_CONFIG_VERSION;
 // Only confirmed for prod, like EnvironmentConfig.gameEventBaseUrl - unconfirmed for QA.
-const GAME_EVENT_BUILT_IN_MULTI_CONFIG_VERSION = "a26f2bc38d9f20a570ca53f608fcf462";
+const GAME_EVENT_BUILT_IN_MULTI_CONFIG_VERSION = PROD_CONFIG.builtInMultiConfigVersion;
 
 export function gameEventChecksum(eventId: string, gameEventType: string, eventData: unknown): string {
   const eventDataStr = JSON.stringify(eventData);
