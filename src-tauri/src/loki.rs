@@ -6,9 +6,9 @@ use std::time::{SystemTime, UNIX_EPOCH};
 // across APP_START, CONNECT, and GET_PLAYER in the same session - not re-derived per call. Same
 // values on both prod and QA. Refreshed 2026-09-18 from a fresh prod capture (only prod - QA's
 // value is assumed unchanged, not independently reconfirmed this time).
-pub(crate) const GAME_CONFIG_VERSION: &str = "39544f90b23c604016f7549b4561719a";
-pub(crate) const MULTI_CONFIG_VERSION: &str = "baa3abeef58d35f24dfb0ee70b15f130";
-pub(crate) const INSTALL_ID: &str = "scraper-installid";
+pub(crate) const GAME_CONFIG_VERSION: &str = "d885a41a5ee4d1617ce6f69accbb0610";
+pub(crate) const MULTI_CONFIG_VERSION: &str = "d885a41a5ee4d1617ce6f69accbb0610";
+pub(crate) const INSTALL_ID: &str = "541ac316-4bc3-4d48-8d22-59cc9ca423e1";
 
 // The fields below this line come straight from a real captured QA CONNECT request and differ
 // from prod. Device/hardware fingerprint fields (os, model, screen size, graphics, ram, ...)
@@ -40,7 +40,7 @@ const PROD_CONFIG: EnvironmentConfig = EnvironmentConfig {
     bundle_id: "com.snowprintstudios.tacticus",
     jenkins_build_branch_info: "release",
     // Refreshed 2026-09-18 from a fresh prod capture.
-    built_in_multi_config_version: "70bbe6c887f27cd4143ced37954a1fad",
+    built_in_multi_config_version: "2eb1edf4742696b9a352f5d184641b20",
 };
 
 // game_event_base_url here is derived by analogy with prod (same api-staging host, same
