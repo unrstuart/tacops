@@ -14,7 +14,8 @@ use tokio_tungstenite::tungstenite::Message;
 use tokio_tungstenite::WebSocketStream;
 
 use crate::loki::{
-    connect, environment_config, now_ms, player_event, EnvironmentConfig, INSTALL_ID,
+    connect, environment_config, now_ms, player_event, EnvironmentConfig, GAME_CONFIG_VERSION, INSTALL_ID,
+    MULTI_CONFIG_VERSION, PROD_CONFIG,
 };
 
 // Signed game events (the /game-event/game3 service) carry an anti-tamper MD5 digest that covers
@@ -22,9 +23,12 @@ use crate::loki::{
 // match what's embedded in the body. These are the values observed against game3 in captured
 // traffic; the multi-config pair below is NOT covered by the digest (only needs to be plausible).
 const GAME_EVENT_UNIVERSE_VERSION: &str = "universe_not_needed";
-const GAME_EVENT_CONFIG_VERSION: &str = "de0d38b90a5f79c7cb49bcac6c55fc27";
-const GAME_MULTI_CONFIG_VERSION: &str = "2dce8a066bb75217447539d728c0e022";
-const GAME_BUILTIN_MULTI_CONFIG_VERSION: &str = "f6fcc8b8b7bdad47e16dccb4c19bffce";
+// A real GET_GUILD_STATE captured from the actual game client carries exactly the same config trio
+// as APP_START/CONNECT/GET_CRUSADE, so these are the shared loki.rs constants.
+const GAME_EVENT_CONFIG_VERSION: &str = GAME_CONFIG_VERSION;
+const GAME_MULTI_CONFIG_VERSION: &str = MULTI_CONFIG_VERSION;
+// Only confirmed for prod - unconfirmed for QA.
+const GAME_BUILTIN_MULTI_CONFIG_VERSION: &str = PROD_CONFIG.built_in_multi_config_version;
 
 // Sessions last ~1 hour server-side; refresh a little early.
 const SESSION_TTL: Duration = Duration::from_secs(55 * 60);
@@ -84,7 +88,7 @@ async fn post_game_event(
     let d = sign_game_event(&game_event_salt()?, &event_id, game_event_type, &event_data_string);
     let body = json!({
         "gameEvents": [{
-            "metaData": { "rewards": [] },
+            "metaData": {},
             "gameEventType": game_event_type,
             "eventData": event_data,
             "eventId": event_id,
