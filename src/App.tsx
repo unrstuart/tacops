@@ -11,6 +11,7 @@ import { OperationsTable } from "./components/OperationsTable";
 import { OperationsCards } from "./components/OperationsCards";
 import { CharactersTable } from "./components/CharactersTable";
 import { MowTable } from "./components/MowTable";
+import { resolveSavedTab, tabsForPlatform, TABS } from "./app-tabs";
 import { GuildChatTab } from "./components/GuildChatTab";
 import { ArenaTab } from "./components/ArenaTab";
 import { OnslaughtTab } from "./components/OnslaughtTab";
@@ -62,21 +63,7 @@ import type { CrusadeData, CrusadeSectorMap, Environment, ExpeditionBoardEntry, 
 import type { HeroQuestJar } from "./hero-quests/hero-quest-view-model";
 import type { TrackedPlanetSample, TrackedPlanetState } from "./crusade/planet-tracker-view-model";
 
-const TABS = [
-  { id: "operations", label: "Operations" },
-  { id: "status", label: "Status" },
-  { id: "crusade", label: "Crusade" },
-  { id: "monitor", label: "Monitor" },
-  { id: "guildchat", label: "Guild Chat" },
-  { id: "arena", label: "Arena" },
-  { id: "onslaught", label: "Onslaught" },
-  { id: "guildwar", label: "Guild War" },
-  { id: "offenseteams", label: "Offense Teams" },
-  { id: "characters", label: "Characters" },
-  { id: "mows", label: "Machines of War" },
-  { id: "coverage", label: "Board Coverage" },
-  { id: "heroquests", label: "Hero Quests" },
-];
+const APP_TABS = tabsForPlatform(TABS, isTauri());
 
 const FETCH_COUNTDOWN_SECONDS = 60;
 // Outer watchdog for the board-solver's optimal-solve worker (see its own effect for why this
@@ -122,10 +109,9 @@ export function App() {
   // future rename/removal), same guard shape as devDataSource above.
   const [activeTab, setActiveTab] = useState(() => {
     try {
-      const saved = localStorage.getItem(ACTIVE_TAB_STORAGE_KEY);
-      return saved && TABS.some((tab) => tab.id === saved) ? saved : TABS[0].id;
+      return resolveSavedTab(APP_TABS, localStorage.getItem(ACTIVE_TAB_STORAGE_KEY));
     } catch {
-      return TABS[0].id;
+      return APP_TABS[0].id;
     }
   });
   // Only the Tabs bar's onChange goes through this - resetToAnonymousView below intentionally
@@ -1471,7 +1457,7 @@ export function App() {
             </>
           )}
 
-          {devModeEnabled && <Tabs tabs={TABS} active={activeTab} onChange={setActiveTabPersisted} />}
+          {devModeEnabled && <Tabs tabs={APP_TABS} active={activeTab} onChange={setActiveTabPersisted} />}
 
           <div className="w-full overflow-x-auto pt-2">
             {activeTab === "operations" && (
