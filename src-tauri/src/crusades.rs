@@ -1,4 +1,6 @@
-use crate::loki::{bootstrap_session, envelope, now_ms, post, INSTALL_ID};
+use crate::loki::{
+    bootstrap_session, envelope, now_ms, post, GAME_CONFIG_VERSION, INSTALL_ID, MULTI_CONFIG_VERSION, PROD_CONFIG,
+};
 use md5::{Digest, Md5};
 use serde_json::{json, Value};
 use uuid::Uuid;
@@ -11,20 +13,14 @@ use uuid::Uuid;
 const GAME_EVENT_SALT: &str = "Sp#!";
 const UNIVERSE_VERSION: &str = "universe_not_needed";
 
-// Deliberately NOT loki::GAME_CONFIG_VERSION/MULTI_CONFIG_VERSION, and not
-// config.built_in_multi_config_version either. These three travel together as one matched set
-// representing the live client's *current* config generation - confirmed by a live capture of a
-// totally unrelated playerEvent call (a fresh APP_START) showing the identical trio. loki.rs's
-// constants are simply from an older generation that CONNECT/GET_PLAYER still tolerate, while
-// GET_CRUSADE strictly validates against the current one (a first live GET_CRUSADE call using
-// loki.rs's older MULTI_CONFIG_VERSION/built_in_multi_config_version here failed with
-// "Could not find gameConfig ... in multiConfig=..."). If this trio ever goes stale again,
-// recapture all three together from *any* current live call - they're not something unique to
-// game-event calls, just the current generation, whatever call happens to be handy to capture.
-const GAME_EVENT_GAME_CONFIG_VERSION: &str = "095fb039d4e0a0b1ff90b8104ca5e393";
-const GAME_EVENT_MULTI_CONFIG_VERSION: &str = "abe12f6fd5361f20f5379ae62ecd5882";
+// A real GET_CRUSADE captured from the actual game client carries exactly the same config trio as
+// APP_START/CONNECT, so game events share loki.rs's constants instead of having their own.
+// If the server ever rejects these ("Could not find gameConfig ..."), recapture from any current
+// live call - the whole client moves to a new generation at once.
+const GAME_EVENT_GAME_CONFIG_VERSION: &str = GAME_CONFIG_VERSION;
+const GAME_EVENT_MULTI_CONFIG_VERSION: &str = MULTI_CONFIG_VERSION;
 // Only confirmed for prod, like EnvironmentConfig::game_event_base_url - unconfirmed for QA.
-const GAME_EVENT_BUILT_IN_MULTI_CONFIG_VERSION: &str = "a26f2bc38d9f20a570ca53f608fcf462";
+const GAME_EVENT_BUILT_IN_MULTI_CONFIG_VERSION: &str = PROD_CONFIG.built_in_multi_config_version;
 
 fn game_event_checksum(event_id: &str, game_event_type: &str, event_data: &Value) -> String {
     let event_data_str = serde_json::to_string(event_data).expect("Value serialization can't fail");

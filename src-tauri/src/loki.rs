@@ -7,14 +7,20 @@ use std::time::{SystemTime, UNIX_EPOCH};
 // values on both prod and QA. Refreshed 2026-09-18 from a fresh prod capture (only prod - QA's
 // value is assumed unchanged, not independently reconfirmed this time).
 pub(crate) const GAME_CONFIG_VERSION: &str = "d885a41a5ee4d1617ce6f69accbb0610";
-pub(crate) const MULTI_CONFIG_VERSION: &str = "d885a41a5ee4d1617ce6f69accbb0610";
+pub(crate) const MULTI_CONFIG_VERSION: &str = "e5a998c56f2c7fe0fcbe4108e22a4bb5";
 pub(crate) const INSTALL_ID: &str = "541ac316-4bc3-4d48-8d22-59cc9ca423e1";
+// Device identity copied from a real APP_START captured from the actual macOS game client.
+const DEVICE_ID: &str = "1018676D-2ABE-5852-8EFF-270929BC5630";
+const DEVICE_OS: &str = "Mac OS X 27.3.0";
+const DEVICE_TYPE: &str = "Mac14,7";
+const LOCALE: &str = "en-US";
+const PLATFORM: &str = "macOS";
+const STORE: &str = "WebStore";
+const DISTRIBUTION: &str = "Desktop";
+const COUNTRY_CODE: &str = "ZZ";
 
-// The fields below this line come straight from a real captured QA CONNECT request and differ
-// from prod. Device/hardware fingerprint fields (os, model, screen size, graphics, ram, ...)
-// are deliberately left as generic scraper values on both environments instead of mirrored from
-// that capture - prod already works fine with fully fake device data, so there's no evidence the
-// backend validates them.
+// Per-environment fields. Device/hardware fingerprint fields in CONNECT are copied verbatim from a
+// real prod CONNECT captured from the actual macOS game client and are sent on both environments.
 pub(crate) struct EnvironmentConfig {
     base_url: &'static str,
     // Same host/session as base_url's player/player2 tree, but game-event calls (GET_CRUSADE,
@@ -32,7 +38,7 @@ pub(crate) struct EnvironmentConfig {
     pub(crate) built_in_multi_config_version: &'static str,
 }
 
-const PROD_CONFIG: EnvironmentConfig = EnvironmentConfig {
+pub(crate) const PROD_CONFIG: EnvironmentConfig = EnvironmentConfig {
     base_url: "https://api-live.loki.snowprintstudios.com/player/player2/userId",
     game_event_base_url: "https://api-live.loki.snowprintstudios.com/game-event/game3/userId",
     websocket_host: "websocket-live.loki.snowprintstudios.com",
@@ -156,18 +162,20 @@ pub(crate) async fn connect(
         json!({
             "appId": "loki",
             "apiVersion": "0.1",
-            "os": "Linux",
-            "deviceType": "server",
-            "deviceName": "scraper",
-            "deviceId": "scraper",
-            "locale": "en_US",
+            "os": DEVICE_OS,
+            "deviceType": DEVICE_TYPE,
+            "deviceName": "",
+            "deviceId": DEVICE_ID,
+            "locale": LOCALE,
             "userId": user_id,
             "appVersion": "1.45.68.3243",
             "universeVersion": "universe_not_needed",
             "installId": INSTALL_ID,
-            "platform": "Linux",
-            "store": "Server",
-            "countryCode": "US",
+            "platform": PLATFORM,
+            "store": STORE,
+            "distribution": DISTRIBUTION,
+            "countryCode": COUNTRY_CODE,
+            "storefrontCountryCode": "NotAvailable",
         }),
         config,
     );
@@ -178,27 +186,27 @@ pub(crate) async fn connect(
         "clientSecret": client_secret,
         "deviceData": {
             "installId": INSTALL_ID,
-            "deviceId": "scraper",
-            "countryCode": "US",
-            "locale": "en_US",
-            "manufacturer": "scraper",
-            "model": "scraper",
-            "os": "Linux",
+            "deviceId": DEVICE_ID,
+            "countryCode": COUNTRY_CODE,
+            "locale": LOCALE,
+            "manufacturer": "EditorManufacturer",
+            "model": DEVICE_TYPE,
+            "os": DEVICE_OS,
             "buildString": "1.45.68.3243",
-            "screenWidth": 1920,
-            "screenHeight": 1080,
-            "platform": "Linux",
-            "store": "Server",
-            "distribution": "Desktop",
-            "ram": 8192,
+            "screenWidth": 642,
+            "screenHeight": 1942,
+            "platform": PLATFORM,
+            "store": STORE,
+            "distribution": DISTRIBUTION,
+            "ram": 16384,
             "environmentId": config.environment_id,
             "jenkinsBuildBranchInfo": config.jenkins_build_branch_info,
             "bundleId": config.bundle_id,
-            "graphicsDeviceName": "None",
-            "graphicsShaderLevel": 0,
-            "graphicsMemorySize": 0,
-            "processorType": "scraper",
-            "supportedTextureFormats": "None",
+            "graphicsDeviceName": "Apple M2",
+            "graphicsShaderLevel": 50,
+            "graphicsMemorySize": 12124,
+            "processorType": "Apple M2",
+            "supportedTextureFormats": "ASTC",
         }
     });
     // QA's credentials file has no snowId at all, and a real captured QA CONNECT request omits
